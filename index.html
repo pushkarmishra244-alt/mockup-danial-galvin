@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Danial &amp; Galvin Unisex Salon &amp; Academy, Patna — Concept Mockup</title>
+<meta name="description" content="Concept homepage mockup for Danial & Galvin Unisex Salon & Academy, Patna.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141210;--coal:#1e1a17;--gold:#c9a45c;--gold2:#e8cf9a;--cream:#f7f1e6;--mut:#b8aa97}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Manrope,sans-serif;background:var(--ink);color:var(--cream);line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.topbar{background:var(--gold);color:#20180c;text-align:center;font-size:.78rem;font-weight:700;letter-spacing:.06em;padding:10px 16px}
+nav{position:sticky;top:0;z-index:10;background:rgba(20,18,16,.92);backdrop-filter:blur(10px);border-bottom:1px solid #332b22}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.65rem;font-weight:600;letter-spacing:.02em}.logo em{color:var(--gold)}
+.logo small{display:block;font-family:Manrope;font-size:.58rem;letter-spacing:.42em;text-transform:uppercase;color:var(--mut)}
+.links{display:flex;gap:28px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}.links a:hover{color:var(--gold2)}
+.btn{display:inline-block;background:var(--gold);color:#20180c;padding:13px 28px;border-radius:2px;font-weight:700;letter-spacing:.05em;border:1px solid var(--gold);transition:.25s;cursor:pointer}
+.btn:hover{background:transparent;color:var(--gold2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--cream);border-color:#574a38}.btn.ghost:hover{border-color:var(--gold);color:var(--gold2)}
+.btn.wa{background:#1faa55;border-color:#1faa55;color:#fff}.btn.wa:hover{background:transparent;color:#5fd68c}
+.hero{position:relative;overflow:hidden;background:radial-gradient(800px 480px at 90% -10%,rgba(201,164,92,.28),transparent),radial-gradient(600px 500px at -10% 110%,rgba(201,164,92,.14),transparent),var(--ink)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center;padding:88px 0 80px}
+.eyebrow{letter-spacing:.38em;text-transform:uppercase;font-size:.7rem;color:var(--gold);font-weight:700;margin-bottom:18px}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.06}
+h1{font-size:clamp(2.9rem,6vw,5rem)}h1 em,h2 em{color:var(--gold);font-style:italic}
+h2{font-size:clamp(2.2rem,4.2vw,3.2rem)}
+.lede{font-size:1.12rem;font-weight:300;color:#ddd2bf;margin:22px 0 32px;max-width:34rem}
+.cta{display:flex;gap:14px;flex-wrap:wrap}.note{margin-top:16px;font-size:.85rem;color:var(--mut)}
+.panel{position:relative;height:520px;border:1px solid #3a3126;background:linear-gradient(165deg,#2b241c,#171310 60%);overflow:hidden}
+.panel:before{content:"D&G";position:absolute;inset:0;display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:9rem;color:rgba(201,164,92,.16);letter-spacing:.05em}
+.panel svg{position:absolute;inset:auto 0 0;width:100%}
+.badge{position:absolute;background:rgba(20,18,16,.88);border:1px solid #4a3d2b;padding:14px 20px;backdrop-filter:blur(6px)}
+.badge b{font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:var(--gold2);display:block;line-height:1}
+.badge span{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.b1{left:22px;top:26px}.b2{right:22px;bottom:26px;text-align:right}
+.strip{border-block:1px solid #332b22;background:var(--coal)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:28px 24px;text-align:center}
+.strip b{font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:var(--gold2);display:block}
+.strip span{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+section{padding:88px 0}.head{max-width:660px;margin-bottom:46px}.head.center{margin-inline:auto;text-align:center}
+.head p{font-weight:300;color:#d8cbb4;margin-top:14px;font-size:1.05rem}
+.sample{display:inline-block;font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;background:rgba(201,164,92,.16);color:var(--gold2);border:1px solid rgba(201,164,92,.4);padding:4px 11px;border-radius:999px;font-weight:700;vertical-align:middle;margin-left:8px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--coal);border:1px solid #332b22;padding:36px 30px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--gold)}
+.icon{width:56px;height:56px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin-bottom:20px}
+.card h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;margin-bottom:10px}
+.card p{font-weight:300;color:#d8cbb4;font-size:.97rem}
+.card ul{list-style:none;margin-top:18px;border-top:1px dashed #3d3428}
+.card li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed #3d3428;font-size:.94rem}
+.card li b{color:var(--gold2)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #332b22;overflow:hidden}
+.split>div{padding:56px 48px}
+.split .dark{background:linear-gradient(140deg,#2e251a,#1a1510)}
+.split .light{background:var(--cream);color:#241c12}.split .light p{color:#5c4f3d}
+.split p{font-weight:300;margin:16px 0 26px}
+.split ul{list-style:none;margin-bottom:28px}.split li{padding:9px 0;border-bottom:1px dashed rgba(160,135,90,.45);display:flex;justify-content:space-between;gap:12px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+form{background:var(--coal);border:1px solid #332b22;padding:38px}
+form h3{font-family:'Cormorant Garamond',serif;font-size:1.7rem}
+label{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:700;margin:16px 0 6px}
+input,select,textarea{width:100%;padding:13px 15px;background:var(--ink);border:1px solid #3d3428;color:var(--cream);font-family:inherit;font-size:1rem;border-radius:2px}
+form .btn{width:100%;margin-top:24px;font-size:1rem}
+#thanks{display:none;background:rgba(31,170,85,.14);border:1px solid #2c7a4a;color:#9fe3b6;padding:14px;margin-top:16px;text-align:center}
+.form-note{font-size:.82rem;color:var(--mut);margin-top:14px;text-align:center}
+.loc{background:var(--coal);border-block:1px solid #332b22}
+.loc-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.map{height:280px;border:1px solid #3d3428;background:linear-gradient(rgba(201,164,92,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(201,164,92,.08) 1px,transparent 1px),#171310;background-size:44px 44px;position:relative;display:grid;place-items:center}
+.pin{text-align:center}.pin b{font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:var(--gold2);display:block}
+footer{padding:56px 0 36px;text-align:center;color:var(--mut)}
+footer .logo{color:var(--cream)}footer p{font-weight:300;font-size:.92rem;margin-top:14px}footer a{color:var(--gold2);text-decoration:underline}
+@media(max-width:900px){.links{display:none}.hero-grid,.split,.book,.loc-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.strip .wrap{grid-template-columns:repeat(2,1fr)}.panel{height:400px}.split>div{padding:40px 28px}section{padding:60px 0}}
+</style></head><body>
+<div class="topbar">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</div>
+<nav><div class="wrap nav">
+<a class="logo" href="#">Danial <em>&amp;</em> Galvin<small>Unisex Salon &amp; Academy · Patna</small></a>
+<div class="links"><a href="#salon">Salon</a><a href="#bridal">Bridal</a><a href="#academy">Academy</a><a href="#visit">Visit</a></div>
+<a class="btn" href="#book">Book a chair</a>
+</div></nav>
+
+<header class="hero"><div class="wrap hero-grid">
+<div>
+<p class="eyebrow">Unisex Salon &amp; Academy · Patna</p>
+<h1>Where Patna comes to be <em>beautiful</em> — and to learn the craft.</h1>
+<p class="lede">Bridal artistry, everyday grooming for him and her, and an academy training the next generation of stylists — all under one roof, now with a home on the web to match the following you've built on Instagram.</p>
+<div class="cta"><a class="btn wa" href="#book">Book on WhatsApp (concept)</a><a class="btn ghost" href="#academy">Explore the academy</a></div>
+<p class="note">Concept button — on the live site this opens a WhatsApp chat with the salon. No number is shown in this mockup.</p>
+</div>
+<div class="panel" aria-hidden="true">
+<svg viewBox="0 0 400 240" preserveAspectRatio="none"><path d="M0 170 Q110 90 210 150 T400 130 V240 H0Z" fill="rgba(201,164,92,.20)"/><path d="M0 205 Q130 140 250 185 T400 175 V240 H0Z" fill="rgba(201,164,92,.32)"/><circle cx="305" cy="62" r="30" fill="rgba(232,207,154,.8)"/></svg>
+<div class="badge b1"><b>22K</b><span>Instagram followers</span></div>
+<div class="badge b2"><b>Salon + Academy</b><span>One address in Patna</span></div>
+</div>
+</div></header>
+
+<div class="strip"><div class="wrap">
+<div><b>22K</b><span>Instagram community</span></div>
+<div><b>Bridal</b><span>Signature looks</span></div>
+<div><b>Unisex</b><span>For him &amp; her</span></div>
+<div><b>Academy</b><span>Learn the craft</span></div>
+</div></div>
+
+<section id="salon"><div class="wrap">
+<div class="head center"><p class="eyebrow">The Salon</p><h2>Services for <em>every</em> occasion</h2>
+<p>A menu clients can browse before they visit — and book in one tap. <span class="sample">Sample menu &amp; prices</span></p></div>
+<div class="cards">
+<article class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a45c" stroke-width="1.6"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8.5 20 20M8.5 15.5 20 4"/></svg></div>
+<h3>Hair Studio</h3><p>Cuts, colour and treatments shaped around your hair, not a template.</p>
+<ul><li>Signature cut &amp; finish <b>₹599*</b></li><li>Global colour <b>₹3,499*</b></li><li>Balayage / highlights <b>₹4,999*</b></li><li>Keratin &amp; smoothening <b>₹5,499*</b></li></ul></article>
+<article class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a45c" stroke-width="1.6"><path d="M12 3c3 4.5 6 7.8 6 11a6 6 0 1 1-12 0c0-3.2 3-6.5 6-11z"/></svg></div>
+<h3>Skin &amp; Grooming</h3><p>Facials, clean-ups and grooming rituals for a fresh, even glow.</p>
+<ul><li>Hydra-glow facial <b>₹2,199*</b></li><li>Clean-up &amp; de-tan <b>₹999*</b></li><li>Beard sculpt &amp; shave <b>₹499*</b></li><li>Mani-pedi ritual <b>₹1,299*</b></li></ul></article>
+<article class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a45c" stroke-width="1.6"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.5 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21z"/></svg></div>
+<h3>Makeup &amp; Occasion</h3><p>Party, engagement and reception looks that photograph beautifully.</p>
+<ul><li>Party makeup <b>₹2,999*</b></li><li>Engagement look <b>₹7,999*</b></li><li>Reception glam <b>₹9,999*</b></li><li>Saree / outfit draping <b>₹799*</b></li></ul></article>
+</div>
+<p style="text-align:center;margin-top:24px;font-size:.85rem;color:var(--mut)">* Sample placeholder prices for illustration — the final menu would be set by the salon.</p>
+</div></section>
+
+<section id="bridal" style="padding-top:0"><div class="wrap"><div class="split">
+<div class="dark"><p class="eyebrow">The Bridal Edit</p><h2>Your day, <em>composed</em> like art</h2>
+<p>Pre-bridal skin journeys, a trial session, and a dedicated artist on the day. A dedicated bridal page lets brides enquire months ahead — while dates are still open.</p>
+<ul><li><span>Classic bridal package*</span><b>₹14,999*</b></li><li><span>Signature HD / airbrush*</span><b>₹21,999*</b></li><li><span>Pre-bridal journey (sample)</span><b>Enquire</b></li></ul>
+<a class="btn" href="#book">Enquire for your date</a></div>
+<div class="light" id="academy"><p class="eyebrow" style="color:#9a7a38">The Academy</p><h2>Learn from the <em>chair</em> next door</h2>
+<p>Train where the work happens. Course pages with clear fees, duration and a one-tap enquiry turn Instagram followers into enrolled students.</p>
+<ul><li><span>Hair dressing foundation*</span><b>Sample course</b></li><li><span>Makeup artistry*</span><b>Sample course</b></li><li><span>Skin &amp; beauty therapy*</span><b>Sample course</b></li></ul>
+<a class="btn ghost" style="color:#241c12;border-color:#b49b6d" href="#book">Ask about courses</a></div>
+</div></div></section>
+
+<section class="loc" id="visit"><div class="wrap loc-grid">
+<div><p class="eyebrow">Visit Us</p><h2>In the heart of <em>Patna</em></h2>
+<p style="font-weight:300;color:#d8cbb4;margin-top:16px">On the live site, this section carries the exact address, opening hours and a “Get directions” button that opens Google Maps — so a follower becomes a walk-in without a single DM.</p>
+<p style="margin-top:24px"><a class="btn ghost" href="#book">Get directions (concept)</a></p></div>
+<div class="map" aria-hidden="true"><div class="pin"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#c9a45c" stroke-width="1.6"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><b>Patna</b><span style="font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)">Map placeholder</span></div></div>
+</div></section>
+
+<section id="book"><div class="wrap book">
+<div><p class="eyebrow">Book / Enquire</p><h2>One message, <em>chair reserved</em></h2>
+<p style="font-weight:300;color:#d8cbb4;margin-top:16px;font-size:1.05rem">Salon booking, bridal dates and academy admissions — three enquiries, one simple form that lands straight in the salon's WhatsApp. Clients enquire at midnight; you confirm in the morning.</p>
+<p style="margin-top:24px"><a class="btn wa" href="#book">Chat on WhatsApp (concept)</a></p>
+<p class="note">Concept button — would link to the salon's real WhatsApp number on the live site.</p></div>
+<form id="f"><h3>Send an enquiry</h3>
+<label for="n">Your name</label><input id="n" placeholder="e.g. Priya Sharma" required>
+<label for="t">I'm interested in</label><select id="t"><option>Salon appointment</option><option>Bridal package</option><option>Academy course</option><option>Something else</option></select>
+<label for="d">Preferred date (if booking)</label><input id="d" type="date">
+<label for="m">Message</label><textarea id="m" rows="3" placeholder="Tell us what you have in mind…"></textarea>
+<button class="btn" type="submit">Send enquiry (concept)</button>
+<div id="thanks">This is a concept form — on the live site your enquiry would reach the salon instantly on WhatsApp.</div>
+<p class="form-note">Demo only · No details are sent or stored</p></form>
+</div></section>
+
+<footer><div class="wrap">
+<div class="logo">Danial <em>&amp;</em> Galvin</div>
+<p>Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</p>
+<p>Designed by <a href="https://pushkar-portfolio-six.vercel.app">Pushkar Mishra</a> · Want a site like this for your business?</p>
+</div></footer>
+<script>document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('thanks').style.display='block'});</script>
+</body></html>
